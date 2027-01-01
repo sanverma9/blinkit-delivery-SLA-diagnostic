@@ -28,4 +28,4 @@ sum of store_id = 59229
 6. Extra columns are added for date, hour, time of day and on-time status. An order taking exactly 10 minutes is on time, because "within 10 minutes" includes 10.
 
 ## AI help
-An AI assistant (Claude) wrote the analysis code in code/ and drafted the written files in docs/, agent/ and this README, using my results and my short answers. I ran the code in Google Colab.
+An AI assistant (Claude) wrote the analysis code in code. Google Colab was used.
