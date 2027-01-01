@@ -8,8 +8,8 @@
 - Colour: one blue shade, darker for a lower on-time rate. Colour-blind friendly, no rainbow.
 - Values (from outputs/part_b_cell_table.csv):
 
-```
-cell,orders,on_time_pct,mean_delivery_min
+
+```cell,orders,on_time_pct,mean_delivery_min
 Andheri | Evening,472,8.2627,13.6377
 Koramangala | Evening,484,30.5785,11.8079
 Whitefield | Lunch,367,51.4986,10.4741
@@ -33,8 +33,7 @@ Andheri | Morning,297,91.9192,7.7576
 Andheri | Lunch,377,92.0424,7.7772
 Powai | Morning,315,92.0635,7.7968
 Koramangala | Morning,317,92.4290,7.6120
-Koramangala | Afternoon,284,92.6056,7.6268
-```
+Koramangala | Afternoon,284,92.6056,7.6268```
 
 ## Chart 2: When is it worst?
 - Question: which time of day performs worst?
