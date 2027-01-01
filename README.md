@@ -23,9 +23,9 @@ sum of store_id = 59229
 1. Duplicates are dropped so the same order is not counted twice.
 2. Defects are counted before any change, so there is a record of what was wrong.
 3. Cluster and category spellings are standardised so each group is counted as one.
-4. Impossible values are replaced with the median of valid values (9.0000 minutes, 1.8000 km), which extreme values do not pull much. Both medians were computed before they were used to replace anything.
+4. Impossible values are replaced with the median of valid values (9 minutes, 1.8 km), which extreme values do not pull much. Both medians were computed before they were used to replace anything.
 5. Orders with blank delivery times are dropped, because filling them would mean inventing the result we are measuring.
 6. Extra columns are added for date, hour, time of day and on-time status. An order taking exactly 10 minutes is on time, because "within 10 minutes" includes 10.
 
 ## AI help
-An AI assistant (Claude) wrote the analysis code. Google Colab was used.
+An AI assistant was used for coding purposes. Google Colab was used.
